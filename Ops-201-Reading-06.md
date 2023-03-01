@@ -7,3 +7,4 @@ The Windows Defender Security Center does not contain any new tools. However, it
 ***
 ## Things I want to know more about
 Not know more, but will be using it more to gain experience with the ins and outs.
+Can the event viewer and security center be accessed with the command line?
